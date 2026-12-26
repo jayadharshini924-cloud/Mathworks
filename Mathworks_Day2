@@ -1,0 +1,74 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "0f0985e8-3a32-428b-8da7-a23eef16991b",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "ae702d96-cc2b-45ba-9c39-56ffa3d58406",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "MATHWORKS - DAY 2\n",
+      "Numbers: [10, 20, 30, 40, 50]\n",
+      "Total: 150\n",
+      "Average: 30.0\n",
+      "Maximum: 50\n",
+      "Minimum: 10\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(\"MATHWORKS - DAY 2\")\n",
+    "\n",
+    "numbers = [10, 20, 30, 40, 50]\n",
+    "\n",
+    "print(\"Numbers:\", numbers)\n",
+    "print(\"Total:\", sum(numbers))\n",
+    "print(\"Average:\", sum(numbers) / len(numbers))\n",
+    "print(\"Maximum:\", max(numbers))\n",
+    "print(\"Minimum:\", min(numbers))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a94b3080-c134-4f94-b0d9-2c446cd36c69",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.14.6"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
